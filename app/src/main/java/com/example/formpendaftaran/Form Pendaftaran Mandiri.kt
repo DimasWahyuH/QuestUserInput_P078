@@ -152,3 +152,18 @@ fun formscreen() {
                     )
                 }
                 Spacer(modifier = Modifier.weight(1f))
+
+                Button(
+                    onClick = {submitData()},
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp),
+                        shape = RoundedCornerShape(12.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = deepPurple)
+                ) {
+                    Text(text = "Submit", fontSize = 18.sp, color = Color.White)
+                }
+            }
+        }
+    }
+}
