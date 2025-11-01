@@ -40,3 +40,4 @@ val deepPurple = Color(0xFF000000)
 fun formscreen() {
     var nama by remember { mutableStateOf("") }
     var jeniskelamin by remember { mutableStateOf("") }
+    var statusperkawinan by remember { mutableStateOf("") }
