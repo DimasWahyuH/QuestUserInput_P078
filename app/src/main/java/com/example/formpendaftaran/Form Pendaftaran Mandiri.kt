@@ -39,3 +39,4 @@ val deepPurple = Color(0xFF000000)
 @Composable
 fun formscreen() {
     var nama by remember { mutableStateOf("") }
+    var jeniskelamin by remember { mutableStateOf("") }
