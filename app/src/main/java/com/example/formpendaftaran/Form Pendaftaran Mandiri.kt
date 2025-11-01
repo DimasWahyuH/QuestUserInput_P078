@@ -139,3 +139,15 @@ fun formscreen() {
                         }
                     }
                 }
+                Column (modifier = Modifier.fillMaxWidth()){
+                    Text(text = "Alamat", fontWeight = FontWeight.SemiBold, fontSize = 12.sp, color = Color.Black)
+                    Spacer(modifier = Modifier.height(4.dp))
+                    OutlinedTextField(
+                        value = alamat,
+                        onValueChange ={alamat=it},
+                        modifier = Modifier.fillMaxWidth(),
+                        placeholder = {Text(text = "Alamat")},
+                        singleLine = true,
+                        shape = RoundedCornerShape(8.dp)
+                    )
+                }
