@@ -41,3 +41,4 @@ fun formscreen() {
     var nama by remember { mutableStateOf("") }
     var jeniskelamin by remember { mutableStateOf("") }
     var statusperkawinan by remember { mutableStateOf("") }
+    var alamat by remember { mutableStateOf("") }
