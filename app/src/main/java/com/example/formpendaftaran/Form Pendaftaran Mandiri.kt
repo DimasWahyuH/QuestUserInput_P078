@@ -90,3 +90,29 @@ fun formscreen() {
                         shape = RoundedCornerShape(8.dp)
                     )
                 }
+                Column (modifier = Modifier.fillMaxWidth()){
+                    Text(text = "Jenis Kelamin", fontWeight = FontWeight.SemiBold, fontSize = 12.sp, color = Color.Black)
+                    pilihanjeniskelamin.forEach { text ->
+                        Row (
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .selectable(
+                                    selected = (text==jeniskelamin),
+                                    onClick = {jeniskelamin=text}
+
+                                )
+                                .padding(vertical = 4.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                        ){
+                            RadioButton(
+                                selected = (text==jeniskelamin),
+                                onClick = {jeniskelamin=text},
+                                colors = RadioButtonDefaults.colors(selectedColor = deepPurple)
+                            )
+                            Text(text = text, modifier = Modifier.padding(start = 8.dp))
+
+
+                        }
+                    }
+                }
+
