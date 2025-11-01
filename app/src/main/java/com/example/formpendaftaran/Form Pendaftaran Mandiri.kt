@@ -59,3 +59,11 @@ fun formscreen() {
         color = MaterialTheme.colorScheme.background
 
     ){
+        Column(modifier = Modifier.fillMaxSize()) {
+            Box(modifier = Modifier
+                .fillMaxWidth()
+                .height(100.dp)
+                .background(lightpurple)
+                .padding(16.dp),
+                contentAlignment = Alignment.CenterStart
+            )
