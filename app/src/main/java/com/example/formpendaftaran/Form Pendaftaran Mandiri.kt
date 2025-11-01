@@ -45,3 +45,11 @@ fun formscreen() {
 
     val pilihanjeniskelamin = listOf("Laki-Laki", "Perempuan")
     val pilihanstatusperkawinan = listOf("Janda", "Lajang", "Duda")
+
+    fun submitData(){
+        println("---Data Pendaftaran---")
+        println("Nama: $nama")
+        println("Jenis Kelamin: $jeniskelamin")
+        println("Status Perkawinan: $statusperkawinan")
+        println("Alamat: $alamat")
+    }
