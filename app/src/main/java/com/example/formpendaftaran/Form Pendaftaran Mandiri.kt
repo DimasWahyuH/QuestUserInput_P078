@@ -116,3 +116,26 @@ fun formscreen() {
                     }
                 }
 
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    Text(text = "Status Perkawinan", fontWeight = FontWeight.SemiBold, fontSize = 12.sp, color = Color.Black)
+                    pilihanstatusperkawinan.forEach { text ->
+                        Row (
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .selectable(
+                                    selected = (text == statusperkawinan),
+                                    onClick = {statusperkawinan=text}
+                                )
+                                .padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+
+                        ){
+                            RadioButton(
+                                selected = (text== statusperkawinan),
+                                onClick = {statusperkawinan=text},
+                                colors = RadioButtonDefaults.colors(selectedColor = deepPurple)
+                            )
+                            Text(text = text, modifier = Modifier.padding(start = 8.dp))
+                        }
+                    }
+                }
