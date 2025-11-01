@@ -42,3 +42,6 @@ fun formscreen() {
     var jeniskelamin by remember { mutableStateOf("") }
     var statusperkawinan by remember { mutableStateOf("") }
     var alamat by remember { mutableStateOf("") }
+
+    val pilihanjeniskelamin = listOf("Laki-Laki", "Perempuan")
+    val pilihanstatusperkawinan = listOf("Janda", "Lajang", "Duda")
