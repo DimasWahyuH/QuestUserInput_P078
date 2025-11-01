@@ -66,4 +66,11 @@ fun formscreen() {
                 .background(lightpurple)
                 .padding(16.dp),
                 contentAlignment = Alignment.CenterStart
-            )
+            ){
+                Text(
+                    text = "Formulir Pendaftaran",
+                    fontSize = 24.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = deepPurple
+                )
+            }
