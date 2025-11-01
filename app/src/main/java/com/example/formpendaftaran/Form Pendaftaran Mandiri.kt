@@ -77,4 +77,16 @@ fun formscreen() {
             Column(modifier = Modifier.fillMaxSize().padding(16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(16.dp)
-            )
+            ) {
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    Text(text = "Nama Lengkap", fontWeight = FontWeight.SemiBold, fontSize = 12.sp, color = Color.Black)
+                    Spacer(modifier = Modifier.height(4.dp))
+                    OutlinedTextField(
+                        value = nama,
+                        onValueChange = {nama=it},
+                        modifier = Modifier.fillMaxSize(),
+                        placeholder = {Text(text = "Isian Nama Lengkap")},
+                        singleLine = true,
+                        shape = RoundedCornerShape(8.dp)
+                    )
+                }
