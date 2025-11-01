@@ -53,3 +53,9 @@ fun formscreen() {
         println("Status Perkawinan: $statusperkawinan")
         println("Alamat: $alamat")
     }
+
+    Surface(
+        modifier = Modifier.fillMaxSize(),
+        color = MaterialTheme.colorScheme.background
+
+    ){
