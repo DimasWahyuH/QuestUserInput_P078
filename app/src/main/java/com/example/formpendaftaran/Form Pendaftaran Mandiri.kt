@@ -151,3 +151,4 @@ fun formscreen() {
                         shape = RoundedCornerShape(8.dp)
                     )
                 }
+                Spacer(modifier = Modifier.weight(1f))
